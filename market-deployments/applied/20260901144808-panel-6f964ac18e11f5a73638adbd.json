@@ -1,0 +1,19 @@
+{
+  "application": {
+    "id": "panel-6f964ac18e11f5a73638adbd",
+    "expected_revision": 598,
+    "expected_hash": "6e6de085a29b587993db58cf3d316f0975325798d726689ecdeb73bda60af274",
+    "file_fingerprint": "6a35b4138e4d02ed38eff634817563b4fb285fc7582c669db4c0d1a9c33513a6",
+    "changes": [
+      {
+        "table": "market_catalog_visibility",
+        "before": null,
+        "after": {
+          "enabled": true,
+          "item_id": 15114
+        }
+      }
+    ]
+  },
+  "op": "apply_portable"
+}

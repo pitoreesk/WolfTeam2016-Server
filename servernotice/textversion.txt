@@ -1,0 +1,4 @@
+StringTable.dat	-1366820529
+ExitemText.dat	-1575470530
+UpgradeText.dat	2054077475
+WeaponText.dat	-1800822219

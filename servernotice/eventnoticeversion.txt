@@ -1,0 +1,5 @@
+sl_eventnotice1.dtx	27
+sl_eventnotice2.dtx	31
+sl_eventnotice3.dtx	24
+sl_eventnotice4.dtx	30
+sl_eventnotice5.dtx	25

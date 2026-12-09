@@ -1,0 +1,62 @@
+{
+  "application": {
+    "id": "panel-76f52a47f45ae8c5b095a7b2",
+    "expected_revision": 3252,
+    "expected_hash": "735f438d3349c17f0fc3297ffb89248ef122159d2a86ec5cf577d0d4f84c8aab",
+    "file_fingerprint": "a7a23f27d09ef8a36874ac17d0239d39d651ceaac3a5eb05857fe0af885322a2",
+    "changes": [
+      {
+        "table": "wpack_product_components",
+        "before": {
+          "days": 0,
+          "item_id": 15075,
+          "position": 0,
+          "product_item_id": 14907,
+          "quantity": 30
+        },
+        "after": {
+          "days": 0,
+          "item_id": 15075,
+          "position": 0,
+          "product_item_id": 14907,
+          "quantity": 1
+        }
+      },
+      {
+        "table": "wpack_product_components",
+        "before": {
+          "days": 0,
+          "item_id": 15061,
+          "position": 1,
+          "product_item_id": 14907,
+          "quantity": 30
+        },
+        "after": {
+          "days": 0,
+          "item_id": 15061,
+          "position": 1,
+          "product_item_id": 14907,
+          "quantity": 1
+        }
+      },
+      {
+        "table": "wpack_product_components",
+        "before": {
+          "days": 0,
+          "item_id": 15113,
+          "position": 2,
+          "product_item_id": 14907,
+          "quantity": 30
+        },
+        "after": {
+          "days": 0,
+          "item_id": 15113,
+          "position": 2,
+          "product_item_id": 14907,
+          "quantity": 1
+        }
+      }
+    ]
+  },
+  "op": "apply_portable"
+}

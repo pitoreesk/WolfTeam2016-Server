@@ -1,0 +1,43 @@
+{
+  "application": {
+    "id": "panel-d6694007aa22fa5d74960ffa",
+    "expected_revision": 44,
+    "expected_hash": "76f79cfb014484bd480837473a39c9107ebfb2806818819b87e6cdd0ae8158cd",
+    "file_fingerprint": "e3007bc74b4272cdfac498e060a05f6bb01570acad360dc270c6ec483b13ea70",
+    "changes": [
+      {
+        "table": "premium_shop_items",
+        "before": null,
+        "after": {
+          "enabled": true,
+          "entry_flag": 0,
+          "entry_kind": 0,
+          "item_id": 3084,
+          "per_user_limit": 500,
+          "position": 15,
+          "price_currency": 0,
+          "price_mode": 0,
+          "reserved_a": 0,
+          "reserved_b": 0,
+          "reserved_c": 0,
+          "reserved_d": 0,
+          "sold_count": 0,
+          "stock_total": 500
+        }
+      },
+      {
+        "table": "premium_shop_item_prices",
+        "before": null,
+        "after": {
+          "days": 30,
+          "duration_slot": 3,
+          "item_id": 3084,
+          "option_index": 0,
+          "price": 500,
+          "wolf_coin_reward": 0
+        }
+      }
+    ]
+  },
+  "op": "apply_portable"
+}

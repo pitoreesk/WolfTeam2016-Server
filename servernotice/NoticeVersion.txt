@@ -1,0 +1,8 @@
+127.0.0.1
+/softnyx/game/Notice/
+8080
+sl_notice1.PNG  215
+sl_notice2.PNG  195
+sl_notice3.PNG  191
+sl_notice4.PNG  177
+sl_notice5.PNG  172

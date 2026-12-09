@@ -1,0 +1,28 @@
+{
+  "application": {
+    "id": "panel-4a7d4283c1207282396c8ccd",
+    "expected_revision": 3118,
+    "expected_hash": "eb94475b689cea5060ac2e90dea7bdcfed499d56b0e807d1e3bc0e9cc949c32b",
+    "file_fingerprint": "a7a23f27d09ef8a36874ac17d0239d39d651ceaac3a5eb05857fe0af885322a2",
+    "changes": [
+      {
+        "table": "wpack_product_components",
+        "before": {
+          "days": 30,
+          "item_id": 5426,
+          "position": 7,
+          "product_item_id": 14906,
+          "quantity": 1
+        },
+        "after": {
+          "days": 30,
+          "item_id": 3058,
+          "position": 7,
+          "product_item_id": 14906,
+          "quantity": 1
+        }
+      }
+    ]
+  },
+  "op": "apply_portable"
+}

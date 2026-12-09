@@ -1,0 +1,20 @@
+{
+  "application": {
+    "id": "panel-fb5417d39787818b8ebeff94",
+    "expected_revision": 595,
+    "expected_hash": "26474d6dc772d09654715753e546f0ab3851a317ea1ee765ece7bf5708591c36",
+    "file_fingerprint": "3f073f598f6850259506dbb34ae18ec3354e93703f5e2dbbc95c7fe7fb36e050",
+    "changes": [
+      {
+        "table": "daily_shop",
+        "before": {
+          "active_day": "2026-01-09",
+          "item_a": 14345,
+          "item_b": 14346
+        },
+        "after": null
+      }
+    ]
+  },
+  "op": "apply_portable"
+}

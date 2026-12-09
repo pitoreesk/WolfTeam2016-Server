@@ -1,0 +1,48 @@
+# Environment, tokens & local runtime configs (never commit real secrets/IPs)
+.env
+*.env
+!*.env.example
+introspect.token
+config.local.ps1
+start-game.ps1
+start-panel.ps1
+start-site.ps1
+
+# Runtime mutable catalog copies (seeded automatically from root *.dat files)
+catalog/*.dat
+!catalog/.gitkeep
+
+# Logs, databases & backups
+logs/
+*.log
+pgdata/
+pgsql/
+backups/
+*.sql.gz
+*.pgdump
+*.tar.gz
+*.zip
+*.7z
+*.rar
+
+# Temporary binary swaps & full copyrighted game client installers
+*.exe.new
+*.exe.bak
+*.pdb
+*.out
+downloads/
+*Setup*.exe
+
+# Keep the 6 shipped WolfTeam 2016 server & loader binaries tracked
+!wtserver.exe
+!wtpanel.exe
+!wtsite.exe
+!wtadmin.exe
+!wtmarket.exe
+!wtloader.exe
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

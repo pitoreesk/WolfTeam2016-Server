@@ -1,0 +1,28 @@
+{
+  "application": {
+    "id": "panel-efd6c0696ebb51bb0fe6d603",
+    "expected_revision": 5692,
+    "expected_hash": "bc3b3959bda8faf243d0add54cc7fca8acae4614e37a2bc41ace9ca780a9f0f2",
+    "file_fingerprint": "4711d0e1cd1ebfb175dbdea0519fed3dcb704a14727ff6d08e2eb18d3abfad5f",
+    "changes": [
+      {
+        "table": "market_price_overrides",
+        "before": {
+          "cash_prices": null,
+          "gold_prices": null,
+          "item_id": 3207,
+          "listed": null,
+          "piece_values": null,
+          "promotion_code": 6,
+          "rewards": null,
+          "value_cash_prices": null,
+          "value_wc_prices": null,
+          "wc_prices": null,
+          "wc_values": null
+        },
+        "after": null
+      }
+    ]
+  },
+  "op": "apply_portable"
+}
